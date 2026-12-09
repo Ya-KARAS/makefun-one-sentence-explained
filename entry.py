@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """make.fun bounty: One Sentence, Make.fun Explained.
-Writes one sentence (23 words) to /output/entry.txt
+Writes one sentence (23 words) to /output/entry.txt.
+The sentence must stay under the 25-word limit and explain
+make.fun to a first-time visitor in one read.
 """
 import os
 
